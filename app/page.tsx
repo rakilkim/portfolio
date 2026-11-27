@@ -24,7 +24,7 @@ export default function Home() {
       </p>
       <p className="text-muted-foreground">blah blah blah</p>
       <button className="bg-accent px-4 py-2 rounded">
-        Get Started
+        a button
       </button>
     </div>
   );

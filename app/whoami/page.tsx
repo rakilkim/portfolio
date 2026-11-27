@@ -9,11 +9,35 @@ export default function Whoami() {
         <Link href="/timeline">timeline</Link>
         <Link href="/whoami">whoami</Link>
       </div>
-      <p className="pb-4 pt-1 text-2xl">
+      <p className="pb-2 pt-1 text-2xl">
+        <strong>Name</strong>
+      </p>
+      <p className="pb-3">
+        Rakil Kim
+      </p>
+      <p className="pb-2 pt-1 text-2xl">
+        <strong>Age</strong>
+      </p>
+      <p className="pb-3">
+        22
+      </p>
+      <p className="pb-2 pt-1 text-2xl">
+        <strong>Gender</strong>
+      </p>
+      <p className="pb-3">
+        Male
+      </p>
+      <p className="pb-2 pt-1 text-2xl">
+        <strong>Location</strong>
+      </p>
+      <p className="pb-3">
+        California, United States
+      </p>
+      <p className="pb-2 pt-1 text-2xl">
         <strong>what i like</strong>
       </p>
       <p className="pb-3">
-        brainstorming projects, technology, ramen.
+        software, friends, games, ramen, pets, snacks, gummies, sleeping.
       </p>
     </div>
   );
